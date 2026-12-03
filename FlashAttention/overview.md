@@ -22,7 +22,6 @@ leads to reduced usage of HBM and thus to speed up in calculations and reduced m
 - Efficient algorithms for forward and backward paths computations
 - Complexity analysis
 - Block sparse version
-The strongest proposal in my opinion:
 - "provide a lower bound, showing that no exact attention algorithm can asymptotically 
 improve on the number of HBM accesses over all SRAM sizes."
 
@@ -59,6 +58,8 @@ Pointing 3 future directions, which as I can see in hindsight, led to more fasci
 engineering effort (addressed in FlexAttention papers)
 - no IO awareness on multiple GPUs, which is probably the most possible and important 
 scenario for production environment
+
+
 (The authors themselves point out first two weaknesses)
 
 - not entirely clear why megatron and hugging face implementations were chosen for
