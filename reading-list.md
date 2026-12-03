@@ -1,6 +1,7 @@
 ## Usefull links
 
 Yandex ML Handbook: https://contest.yandex.ru/tracks/ml/
+GPU glossary: https://modal.com/gpu-glossary
 
 ## Papers
 
@@ -9,8 +10,8 @@ Yandex ML Handbook: https://contest.yandex.ru/tracks/ml/
 | Attention Is All You Need (2017)          | ✅ Read    | Handbook 6.2–6.3              | https://arxiv.org/abs/1706.03762 | TODO                                 |
 | FlashAttention (2022)                     | ✅ Read    | Attention Is All You Need     | https://arxiv.org/abs/2205.14135 | [link](./FlashAttention/overview.md) |
 | [Yandex] IO-aware GNN kernels (ICML 2026) | ✏️ Reading | FlashAttention, Handbook 6.4  | https://arxiv.org/abs/2605.31500 |                                      |
-| GaLore (ICML 2024)                        | To read    | AdamW (helpful), Handbook 14  | https://arxiv.org/abs/2403.03507 |                                      |
 | AdamW / Decoupled Weight Decay (2019)     | To read    | Handbook 14                   | https://arxiv.org/abs/1711.05101 |                                      |
+| GaLore (ICML 2024)                        | To read    | AdamW, Handbook 14            | https://arxiv.org/abs/2403.03507 |                                      |
 | [Yandex] FRUGAL (ICML 2025)               | To read    | GaLore, AdamW, Handbook 14–15 | https://arxiv.org/abs/2411.07837 |                                      |
 | GPTQ (2023)                               | To read    | Attention Is All You Need     | https://arxiv.org/abs/2210.17323 |                                      |
 | [Yandex] AQLM (ICML 2024)                 | To read    | GPTQ                          | https://arxiv.org/abs/2401.06118 |                                      |
