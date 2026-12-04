@@ -3,7 +3,6 @@ My progress in reading ML research papers.
 Mostly interested in efficient, large-scale, GPU-intensive machine learning:
 memory and IO-aware algorithms, GPU kernels, model compression and memory-efficient optimization.
 
-
 ## Usefull links
 
 Yandex ML Handbook: https://contest.yandex.ru/tracks/ml/ <br>
@@ -24,3 +23,4 @@ GPU glossary: https://modal.com/gpu-glossary
 | FlexAttention (MLSys 2025)                | To read    | FlashAttention                | https://arxiv.org/abs/2412.05496 |                                      |
 | FlashFFTConv (2023)                       | To read    | FlashAttention                | https://arxiv.org/abs/2311.05908 |                                      |
 | Ring Attention (ICLR 2024)                | To read    | FlashAttention                | https://arxiv.org/abs/2310.01889 |                                      |
+| ADAM (ICLR 2015)                          | To read    | Handbook 14                   | https://arxiv.org/abs/1412.6980  |                                      |
