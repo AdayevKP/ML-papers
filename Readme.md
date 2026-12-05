@@ -1,7 +1,9 @@
 My progress in reading ML research papers.
 
-Mostly interested in efficient, large-scale, GPU-intensive machine learning:
-memory and IO-aware algorithms, GPU kernels, model compression and memory-efficient optimization.
+Mostly interested in:
+
+- efficient, large-scale, GPU-intensive machine learning: memory and IO-aware algorithms, GPU kernels, model compression and memory-efficient optimization.
+- graph neural networks
 
 ## Usefull links
 
@@ -15,12 +17,12 @@ GPU glossary: https://modal.com/gpu-glossary
 | Attention Is All You Need (2017)          | ✅ Read    | Handbook 6.2–6.3              | https://arxiv.org/abs/1706.03762 | TODO                                 |
 | FlashAttention (2022)                     | ✅ Read    | Attention Is All You Need     | https://arxiv.org/abs/2205.14135 | [link](./FlashAttention/overview.md) |
 | [Yandex] IO-aware GNN kernels (ICML 2026) | ✏️ Reading | FlashAttention, Handbook 6.4  | https://arxiv.org/abs/2605.31500 |                                      |
-| AdamW / Decoupled Weight Decay (2019)     | To read    | Handbook 14                   | https://arxiv.org/abs/1711.05101 |                                      |
+| AdamW / Decoupled Weight Decay (2019)     | To read    | Handbook 14, ADAM             | https://arxiv.org/abs/1711.05101 |                                      |
+| ADAM (ICLR 2015)                          | To read    | Handbook 14                   | https://arxiv.org/abs/1412.6980  |                                      |
 | GaLore (ICML 2024)                        | To read    | AdamW, Handbook 14            | https://arxiv.org/abs/2403.03507 |                                      |
 | [Yandex] FRUGAL (ICML 2025)               | To read    | GaLore, AdamW, Handbook 14–15 | https://arxiv.org/abs/2411.07837 |                                      |
-| GPTQ (2023)                               | To read    | Attention Is All You Need     | https://arxiv.org/abs/2210.17323 |                                      |
+| GPTQ (2023)                               | ✏️ Reading | Attention Is All You Need     | https://arxiv.org/abs/2210.17323 |                                      |
 | [Yandex] AQLM (ICML 2024)                 | To read    | GPTQ                          | https://arxiv.org/abs/2401.06118 |                                      |
 | FlexAttention (MLSys 2025)                | To read    | FlashAttention                | https://arxiv.org/abs/2412.05496 |                                      |
 | FlashFFTConv (2023)                       | To read    | FlashAttention                | https://arxiv.org/abs/2311.05908 |                                      |
 | Ring Attention (ICLR 2024)                | To read    | FlashAttention                | https://arxiv.org/abs/2310.01889 |                                      |
-| ADAM (ICLR 2015)                          | To read    | Handbook 14                   | https://arxiv.org/abs/1412.6980  |                                      |
