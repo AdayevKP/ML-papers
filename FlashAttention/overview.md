@@ -1,4 +1,7 @@
-https://arxiv.org/abs/2205.14135
+## Paper
+Title: FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness
+Link: https://arxiv.org/abs/2205.14135
+Year: 2022
 
 
 The central part of this paper is IO efficient algorithm for calculating exact attention
@@ -65,10 +68,13 @@ scenario for production environment
 - not entirely clear why megatron and hugging face implementations were chosen for
 a GPT-2 benchmarking. They said that it is the most popular implementation. Are they the fastest
 implementations?
-- there are no statements about compute-bound vs memory-bound calculations. Does FlashAttention
-become a compute-bound instead of a memory-bound? Or is there still a gap? How big it is?
 - Path-X and Path-256 still slightly above random chance (63% max for path-256)
 
+
+## Open Questions
 - benchmarking was done on one specific GPU architecture. It is clear that principle will 
 be working for other GPUs but it is interesting to see whether the results change depending on exact 
 GPU hardware
+
+- there are no statements about compute-bound vs memory-bound calculations. Does FlashAttention
+become a compute-bound instead of a memory-bound? Or is there still a gap? How big it is?

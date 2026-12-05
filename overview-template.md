@@ -12,3 +12,5 @@ Year: <br>
 ## Strengths
 
 ## Weaknesses
+
+## Open Questions
