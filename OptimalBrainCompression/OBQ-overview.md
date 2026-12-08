@@ -10,15 +10,15 @@ $$\mathrm{argmin}_{\widehat{\mathbf{W}}_\ell} \quad
 \quad \text{s.t.} \quad
 \mathcal{C}(\widehat{\mathbf{W}}_\ell) > C,$$
 
-where $\widehat{\mathbf{W}_\ell}$ are the pruned weights, $X_\ell$ is the calibration input, and $\mathbf{W}_\ell$ are the original weights of
-layer $\ell$.
+where $`\widehat{\mathbf{W}}_\ell`$ are the pruned weights, $`X_\ell`$ is the calibration input, and $`\mathbf{W}_\ell`$ are the original weights of
+layer $`\ell`$.
 
 The exact solution (for removing one weight) is:
 
 $$w_p = \mathrm{argmin}_{w_p} \frac{w_p^2}{[\mathbf{H}^{-1}]_{pp}}, \quad\boldsymbol{\delta_p} = -\frac{w_p}{[\mathbf{H}^{-1}]_{pp}} \cdot \mathbf{H}^{-1}_{:,p}$$
 
 Idea: at each step, choose a weight $w_p$ to prune and compensate all remaining weights with
-$\boldsymbol{\delta_p}$ to minimize the error.
+$`\boldsymbol{\delta_p}`$ to minimize the error.
 
 Consider the formulas:
 
@@ -26,8 +26,8 @@ $$E(\hat w) = \| wX - \hat w X \|^2 = \| \delta X \|^2 = \delta \,(X X^\top)\, \
 
 $$\nabla E = 2\, X X^\top \delta^\top, \qquad H = \nabla^2 E = 2\, X X^\top$$
 
-The constraints $\mathcal{C}(\widehat{\mathbf{W}}_\ell) > C$ per row at each step are assumed to be
-$(\mathbf{e}_{\mathbf{p}}^\top \boldsymbol{\delta_p} - (-w_p)) = 0$,
+The constraints $`\mathcal{C}(\widehat{\mathbf{W}}_\ell) > C`$ per row at each step are assumed to be
+$`(\mathbf{e}_{\mathbf{p}}^\top \boldsymbol{\delta_p} - (-w_p)) = 0`$,
 which means that $w_p$ is zero after the update is applied to $w$.
 
 The Lagrangian for the minimization task can be written as follows:
@@ -58,6 +58,6 @@ to consider it for compensation in the next steps.
 So the algorithm is as follows:
 - For each row:
     - greedily choose $w_p$ using the quantization formula above
-    - update the remaining weights with $\delta_p$
-    - update the inverse Hessian: $H^{-1} = H_{-p}^{-1}$ (where $H^{-1}$ is taken over the remaining, not yet quantized weights)
+    - update the remaining weights with $`\delta_p`$
+    - update the inverse Hessian: $`H^{-1} = H_{-p}^{-1}$ (where $H^{-1}`$ is taken over the remaining, not yet quantized weights)
     - repeat for all weights in the row
