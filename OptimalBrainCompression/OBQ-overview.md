@@ -6,7 +6,7 @@ The Optimal Brain Quantization (OBQ) algorithm is based on the Optimal Brain Sur
 layer-wise variation of OBS, which suggests pruning one network layer at a time by solving a quadratic-form minimization problem:<br>
 
 $$\mathrm{argmin}_{\widehat{\mathbf{W}}_\ell} \quad
-||\mathbf{W}_\ell \mathbf{X}_\ell - \widehat{\mathbf{W}}_\ell \mathbf{X}_\ell||_2^2
+\lVert \mathbf{W}_\ell \mathbf{X}_\ell - \widehat{\mathbf{W}}_\ell \mathbf{X}_\ell\rVert_2^2
 \quad \text{s.t.} \quad
 \mathcal{C}(\widehat{\mathbf{W}}_\ell) > C,$$
 
@@ -22,7 +22,7 @@ $`\boldsymbol{\delta_p}`$ to minimize the error.
 
 Consider the formulas:
 
-$$E(\hat w) = || wX - \hat w X ||^2 = || \delta X ||^2 = \delta \,(X X^\top)\, \delta^\top$$
+$$E(\hat w) = \lVert wX - \hat w X \rVert^2 = \lVert \delta X \rVert^2 = \delta \,(X X^\top)\, \delta^\top$$
 
 $$\nabla E = 2\, X X^\top \delta^\top, \qquad H = \nabla^2 E = 2\, X X^\top$$
 
@@ -46,7 +46,7 @@ $$w_p = \mathrm{argmin}_{w_p} \frac{(\mathrm{quant}(w_p) - w_p)^2}{[\mathbf{H}^{
 Then they show that pruning or quantizing one weight affects only the error in its own row, so all
 rows can be handled independently. This follows from the fact that
 
-$$||\mathbf{W} \mathbf{X} - \widehat{\mathbf{W}} \mathbf{X}||_2^2 = \sum_{i=1}^{d_{\text{row}}} ||\mathbf{W}_{\mathbf{i},:}\mathbf{X} - \widehat{\mathbf{W}}_{\mathbf{i},:}\mathbf{X}||_2^2.$$
+$$\lVert\mathbf{W} \mathbf{X} - \widehat{\mathbf{W}} \mathbf{X}\rVert_2^2 = \sum_{i=1}^{d_{\text{row}}} \lVert\mathbf{W}_{\mathbf{i},:}\mathbf{X} - \widehat{\mathbf{W}}_{\mathbf{i},:}\mathbf{X}\rVert_2^2.$$
 
 The next step avoids recalculating the inverse Hessian at each step of the algorithm. They suggest the formula
 
