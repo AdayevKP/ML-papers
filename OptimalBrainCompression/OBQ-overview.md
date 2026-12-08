@@ -5,7 +5,7 @@ OBQ algorithm form [Optimal Brain Compression paper](https://arxiv.org/abs/2208.
 The Optimal Brain Quantization (OBQ) algorithm is based on the Optimal Brain Surgeon (OBS) framework. OBQ uses a specific
 layer-wise variation of OBS, which suggests pruning one network layer at a time by solving a quadratic-form minimization problem:<br>
 
-$$\operatorname{argmin}_{\widehat{\mathbf{W}}_\ell} \quad
+$$\mathrm{argmin}_{\widehat{\mathbf{W}}_\ell} \quad
 \|\mathbf{W}_\ell \mathbf{X}_\ell - \widehat{\mathbf{W}}_\ell \mathbf{X}_\ell\|_2^2
 \quad \text{s.t.} \quad
 \mathcal{C}(\widehat{\mathbf{W}}_\ell) > C,$$
@@ -15,7 +15,7 @@ layer $\ell$.
 
 The exact solution (for removing one weight) is:
 
-$$w_p = \operatorname{argmin}_{w_p} \frac{w_p^2}{[\mathbf{H}^{-1}]_{pp}}, \quad\boldsymbol{\delta_p} = -\frac{w_p}{[\mathbf{H}^{-1}]_{pp}} \cdot \mathbf{H}^{-1}_{:,p}$$
+$$w_p = \mathrm{argmin}_{w_p} \frac{w_p^2}{[\mathbf{H}^{-1}]_{pp}}, \quad\boldsymbol{\delta_p} = -\frac{w_p}{[\mathbf{H}^{-1}]_{pp}} \cdot \mathbf{H}^{-1}_{:,p}$$
 
 Idea: at each step, choose a weight $w_p$ to prune and compensate all remaining weights with
 $\boldsymbol{\delta_p}$ to minimize the error.
@@ -34,14 +34,14 @@ The Lagrangian for the minimization task can be written as follows:
 
 $$L(\boldsymbol{\delta_p}, \lambda) = \boldsymbol{\delta}_{\mathbf{p}}^\top \mathbf{H} \boldsymbol{\delta_p} + \lambda(\mathbf{e}_{\mathbf{p}}^\top \boldsymbol{\delta_p} - (-w_p))$$
 
-In OBQ, the constraint is replaced with $(\mathbf{e}_{\mathbf{p}}^\top \boldsymbol{\delta_p} - (\operatorname{quant}(w_p) - w_p)) = 0$, which means that $w$ is quantized exactly onto a quantization grid, so the Lagrangian becomes:
+In OBQ, the constraint is replaced with $(\mathbf{e}_{\mathbf{p}}^\top \boldsymbol{\delta_p} - (\mathrm{quant}(w_p) - w_p)) = 0$, which means that $w$ is quantized exactly onto a quantization grid, so the Lagrangian becomes:
 
-$$L(\boldsymbol{\delta_p}, \lambda) = \boldsymbol{\delta}_{\mathbf{p}}^\top \mathbf{H} \boldsymbol{\delta_p} + \lambda(\mathbf{e}_{\mathbf{p}}^\top \boldsymbol{\delta_p} - (\operatorname{quant}(w_p) - w_p))$$
+$$L(\boldsymbol{\delta_p}, \lambda) = \boldsymbol{\delta}_{\mathbf{p}}^\top \mathbf{H} \boldsymbol{\delta_p} + \lambda(\mathbf{e}_{\mathbf{p}}^\top \boldsymbol{\delta_p} - (\mathrm{quant}(w_p) - w_p))$$
 
 and the OBS solution formulas then become:
 
-$$w_p = \operatorname{argmin}_{w_p} \frac{(\operatorname{quant}(w_p) - w_p)^2}{[\mathbf{H}^{-1}]_{pp}}, \quad
-\boldsymbol{\delta_p} = -\frac{w_p - \operatorname{quant}(w_p)}{[\mathbf{H}^{-1}]_{pp}} \cdot \mathbf{H}^{-1}_{:,p}.$$
+$$w_p = \mathrm{argmin}_{w_p} \frac{(\mathrm{quant}(w_p) - w_p)^2}{[\mathbf{H}^{-1}]_{pp}}, \quad
+\boldsymbol{\delta_p} = -\frac{w_p - \mathrm{quant}(w_p)}{[\mathbf{H}^{-1}]_{pp}} \cdot \mathbf{H}^{-1}_{:,p}.$$
 
 Then they show that pruning or quantizing one weight affects only the error in its own row, so all
 rows can be handled independently. This follows from the fact that
