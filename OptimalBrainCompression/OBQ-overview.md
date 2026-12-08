@@ -1,3 +1,5 @@
+OBQ algorithm form [Optimal Brain Compression paper](https://arxiv.org/abs/2208.11580)
+
 ## Idea
 
 The Optimal Brain Quantization (OBQ) algorithm is based on the Optimal Brain Surgeon (OBS) framework. OBQ uses a specific

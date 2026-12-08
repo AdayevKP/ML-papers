@@ -14,18 +14,18 @@ Understanding deep learning book: https://udlbook.github.io/udlbook/ <br>
 
 ## Papers
 
-| Paper                                                           | Status     | Requires                                        | Link                             | Overview                             |
-| --------------------------------------------------------------- | ---------- | ----------------------------------------------- | -------------------------------- | ------------------------------------ |
-| Attention Is All You Need (2017)                                | ✅ Read    | Handbook 6.2–6.3                                | https://arxiv.org/abs/1706.03762 | TODO                                 |
-| FlashAttention (2022)                                           | ✅ Read    | Attention Is All You Need                       | https://arxiv.org/abs/2205.14135 | [link](./FlashAttention/overview.md) |
-| [Yandex] IO-aware GNN kernels (ICML 2026)                       | ✏️ Reading | FlashAttention, Handbook 6.4                    | https://arxiv.org/abs/2605.31500 |                                      |
-| AdamW / Decoupled Weight Decay (2019)                           | To read    | Handbook 14, ADAM                               | https://arxiv.org/abs/1711.05101 |                                      |
-| ADAM (ICLR 2015)                                                | To read    | Handbook 14                                     | https://arxiv.org/abs/1412.6980  |                                      |
-| GaLore (ICML 2024)                                              | To read    | AdamW, Handbook 14                              | https://arxiv.org/abs/2403.03507 |                                      |
-| [Yandex] FRUGAL (ICML 2025)                                     | To read    | GaLore, AdamW, Handbook 14–15                   | https://arxiv.org/abs/2411.07837 |                                      |
-| OBQ / Optimal Brain Compression (2022) (only quantization part) | ✅ Read    | Handbook 14.3, Handbook 16, Quantization basics | https://arxiv.org/abs/2208.11580 |                                      |
-| GPTQ (2023)                                                     | ✅ Read    | OBQ, Attention Is All You Need                  | https://arxiv.org/abs/2210.17323 | TODO                                 |
-| [Yandex] AQLM (ICML 2024)                                       | ✏️ Reading | GPTQ                                            | https://arxiv.org/abs/2401.06118 |                                      |
-| FlexAttention (MLSys 2025)                                      | To read    | FlashAttention                                  | https://arxiv.org/abs/2412.05496 |                                      |
-| FlashFFTConv (2023)                                             | To read    | FlashAttention                                  | https://arxiv.org/abs/2311.05908 |                                      |
-| Ring Attention (ICLR 2024)                                      | To read    | FlashAttention                                  | https://arxiv.org/abs/2310.01889 |                                      |
+| Paper                                             | Status     | Requires                                        | Link                             | Overview                                                     |
+| ------------------------------------------------- | ---------- | ----------------------------------------------- | -------------------------------- | ------------------------------------------------------------ |
+| Attention Is All You Need (2017)                  | ✅ Read    | Handbook 6.2–6.3                                | https://arxiv.org/abs/1706.03762 | TODO                                                         |
+| FlashAttention (2022)                             | ✅ Read    | Attention Is All You Need                       | https://arxiv.org/abs/2205.14135 | [paper overview](./FlashAttention/overview.md)               |
+| [Yandex] On Efficient Scaling of GNNs (ICML 2026) | ✏️ Reading | FlashAttention, Handbook 6.4                    | https://arxiv.org/abs/2605.31500 |                                                              |
+| AdamW / Decoupled Weight Decay (2019)             | To read    | Handbook 14, ADAM                               | https://arxiv.org/abs/1711.05101 |                                                              |
+| ADAM (ICLR 2015)                                  | To read    | Handbook 14                                     | https://arxiv.org/abs/1412.6980  |                                                              |
+| GaLore (ICML 2024)                                | To read    | AdamW, Handbook 14                              | https://arxiv.org/abs/2403.03507 |                                                              |
+| [Yandex] FRUGAL (ICML 2025)                       | To read    | GaLore, AdamW, Handbook 14–15                   | https://arxiv.org/abs/2411.07837 |                                                              |
+| Optimal Brain Compression (2022) (only OBQ)       | ✅ Read    | Handbook 14.3, Handbook 16, Quantization basics | https://arxiv.org/abs/2208.11580 | [OBQ overview](./OptimalBrainCompression/OBQ-overview.md) |
+| GPTQ (2023)                                       | ✅ Read    | OBQ, Attention Is All You Need                  | https://arxiv.org/abs/2210.17323 | [paper overview](./GPTQ/overview.md)                         |
+| [Yandex] AQLM (ICML 2024)                         | ✏️ Reading | GPTQ                                            | https://arxiv.org/abs/2401.06118 |                                                              |
+| FlexAttention (MLSys 2025)                        | To read    | FlashAttention                                  | https://arxiv.org/abs/2412.05496 |                                                              |
+| FlashFFTConv (2023)                               | To read    | FlashAttention                                  | https://arxiv.org/abs/2311.05908 |                                                              |
+| Ring Attention (ICLR 2024)                        | To read    | FlashAttention                                  | https://arxiv.org/abs/2310.01889 |                                                              |
