@@ -59,5 +59,5 @@ So the algorithm is as follows:
 - For each row:
     - greedily choose $w_p$ using the quantization formula above
     - update the remaining weights with $`\delta_p`$
-    - update the inverse Hessian: $`H^{-1} = H_{-p}^{-1}$ (where $H^{-1}`$ is taken over the remaining, not yet quantized weights)
+    - update the inverse Hessian: $`H^{-1} = H_{-p}^{-1}`$ (where $`H^{-1}`$ is taken over the remaining, not yet quantized weights)
     - repeat for all weights in the row
