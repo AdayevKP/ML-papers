@@ -1,7 +1,7 @@
 ## Paper
-Title: FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness
-Link: https://arxiv.org/abs/2205.14135
-Year: 2022
+Title: FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness <br>
+Link: https://arxiv.org/abs/2205.14135 <br>
+Year: 2022 <br>
 
 
 The central part of this paper is IO efficient algorithm for calculating exact attention

@@ -1,2 +1,3 @@
+ # do not commit locally stored pdf papers
 Sources/*.pdf
 .DS_store
