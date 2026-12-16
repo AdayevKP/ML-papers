@@ -5,30 +5,29 @@
 ### idea
 
 $`x \approx \sum_{m=1}^{M} c^m(i_m), \quad i_m \in 1..K`$
-Where $M$ number of codebooks, $K$ size of each codebook
+Where $M$ is the number of codebooks, $K$ is the size of each codebook
 
-$x$ then represented as $`(i_1, i_2, ..., i_m)`$
+$x$ is then represented as $`(i_1, i_2, ..., i_M)`$
 
 
-$x$ encoded by minimizing encoding error: $`E(i_1, i_2, \ldots i_m) = \lVert x - \sum_{m=1}^{M} c^m(i_m) \rVert^2`$
+$x$ is encoded by minimizing encoding error: $`E(i_1, i_2, \ldots i_m) = \lVert x - \sum_{m=1}^{M} c^m(i_m) \rVert^2`$
 
-In original paper they solved it with a beam search.
+In the original paper they solved it with a beam search.
 
 ### Codebooks learning
-1) initialize all codebooks. (In papers they said that their algorithm generalizes k-means. 
-So i assume that all codebooks initialized as in k-means, by selecting random k clusters centroids for each of the $M$ codebooks)
-And assignment variables $i_1, i_2, ..., i_m$ are initialized randomly.
-2) encode all vectors $x$ with codebooks and beam search
-3) while $x$ encoding is fixed solve minimization task:
-
+1) all assignment variables $i_1, i_2, ..., i_M$ for each vector are initialized randomly.
+2) while encodings $x$ are fixed solve minimization task:
 $$
 \min_{\mathbf{C}} \; \| X - A\,\mathbf{C} \|_F^2
 $$
-where is $`\mathbf{C} = \begin{pmatrix} c^1(1)^\top \\ \vdots \\ c^1(K)^\top \\ \vdots \\ c^M(1)^\top \\ \vdots \\ c^M(K)^\top \end{pmatrix} \in \mathbb{R}^{MK \times D}`$
+where $`\mathbf{C} = \begin{pmatrix} c^1(1)^\top \\ \vdots \\ c^1(K)^\top \\ \vdots \\ c^M(1)^\top \\ \vdots \\ c^M(K)^\top \end{pmatrix} \in \mathbb{R}^{MK \times D}`$
 and $`A_{j,\,(m-1)K + k} = a^j_{km}, \qquad A \in \{0,1\}^{n \times MK}`$. Each row of A has exactly M ones, one in each block of K entries, marking the codeword chosen from each codebook.
 
 
-And this task split into $d$ tasks for each of the dimensions: $`A\, \mathbf{c}_d = \mathbf{x}_d`$
+And this task splits into $D$ tasks one for each of the dimensions $d$: $`A\, \mathbf{c}_d = \mathbf{x}_d`$ which are solved in a least-squares sense
+
+3) encode all vectors $x$ with codebooks and beam search
+4) repeat step 2-3
 
 ## Product quantization (PQ)
 [Paper](https://paper-notes.zhjwpku.com/assets/pdfs/Product_Quantization_for_Nearest_Neighbor_Search.pdf)
