@@ -6,7 +6,7 @@ Year: 2023 <br>
 ## Idea
 
 The problem is that accurate quantization methods are not suitable for LLMs due to their size and simple quantization to the nearest value doesn't perform well on extreme quantizations case - 4, 3 bits quantization.
-The paper suggests using a SOTA post-training, layer-by-layer quantization approach for large language models, which can be stated as an optimization problem $`\mathrm{argmin}_{\widehat{W}} \Vert WX - \widehat{W}X \Vert_2^2`$, where $\widehat{W}$ are the quantized weights.
+The paper suggests using a SOTA post-training, layer-by-layer quantization approach for large language models, which can be stated as an optimization problem $`{\mathrm{argmin}_{\widehat{W}} \Vert WX - \widehat{W}X \Vert_2^2}`$, where $\widehat{W}$ are the quantized weights.
 
 The paper's idea is based on [OBQ](../OptimalBrainCompression/OBQ-overview.md) 
 algorithm from [Optimal Brain Compression paper](https://arxiv.org/abs/2208.11580).

@@ -7,8 +7,8 @@ layer-wise variation of OBS, which suggests pruning one network layer at a time 
 
 $$
 \mathrm{argmin}_{\widehat{W}_\ell}
-
-\lVert W_\ell X_\ell - \widehat{W}_\ell X_\ell\rVert_2^2 \text{s.t.} \quad \mathcal{C}(\widehat{W}_\ell) > C,$$
+\lVert W_\ell X_\ell - \widehat{W}_\ell X_\ell\rVert_2^2 \text{s.t.} \quad \mathcal{C}(\widehat{W}_\ell) > C,
+$$
 
 where $`\widehat{W}_\ell`$ are the pruned weights, $`X_\ell`$ is the calibration input, and $`W_\ell`$ are the original weights of
 layer $`\ell`$.
@@ -26,7 +26,7 @@ $$E(\hat w) = \lVert wX - \hat w X \rVert^2 = \lVert \delta X \rVert^2 = \delta 
 
 $$\nabla E = 2\, X X^\top \delta^\top, \qquad H = \nabla^2 E = 2\, X X^\top$$
 
-The constraints $`\mathcal{C}(\widehat{W}_\ell) > C`$ per row at each step are assumed to be
+The constraints $`{\mathcal{C}(\widehat{W}_\ell) > C}`$ per row at each step are assumed to be
 $`(e_{p}^\top \delta_p - (-w_p)) = 0`$,
 which means that $w_p$ is zero after the update is applied to $w$.
 

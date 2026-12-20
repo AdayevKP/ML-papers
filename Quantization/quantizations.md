@@ -28,7 +28,7 @@ In the original paper they solved it with a beam search.
 2) while encodings $x$ are fixed solve minimization task:
 
 $$
-\min_{\mathbf{C}} \; \| X - A\,\mathbf{C} \|_F^2
+\min_{\mathbf{C}} \Vert X - A\,\mathbf{C} \Vert_F^2
 $$
 
 where $`\mathbf{C} = \begin{pmatrix} c^1(1)^\top \\ \vdots \\ c^1(K)^\top \\ \vdots \\ c^M(1)^\top \\ \vdots \\ c^M(K)^\top \end{pmatrix} \in \mathbb{R}^{MK \times D}`$
